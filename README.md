@@ -34,8 +34,16 @@ Objective 4: Geographic Performance
 5.	Analyzed product, category, discount, and regional performance.
 6.	Created charts and visualizations.
 7.	Designed an interactive dashboard to present key insights
-   ## Dashboard
+ ## Dashboard
   <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/supermart%20dashboard%20screenshot.png">Dashboard</a>
+## Project Insights
+•	Identified the categories contributing the highest sales.
+•	Compared sales and profit across different products.
+•	Analyzed the impact of discounts on profitability.
+•	Identified high-sales and low-profit locations.
+•	Observed sales trends across different time periods.
+## Project Conclusion
+The Supermart Grocery Sales Dashboard helps understand business performance by analyzing sales, profit, products, discounts, and geographical data. The dashboard presents important business insights in a simple visual format and supports data-driven decision-making.
 
 
 
