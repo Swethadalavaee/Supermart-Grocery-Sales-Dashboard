@@ -5,3 +5,5 @@
 •Analyze the relationship between discounts and profit.
 •Identify high-performing states, cities, and regions.
 •Support better business decisions through data analysis.
+## Dataset Used
+https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/Supermart%20Grocery%20Sales%20-%20Retail%20Analytics%20Dataset.csv
