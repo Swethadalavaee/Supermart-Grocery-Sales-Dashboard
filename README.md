@@ -7,3 +7,18 @@
 •Support better business decisions through data analysis.
 ## Dataset Used
 - <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/Supermart%20Grocery%20Sales%20-%20Retail%20Analytics%20Dataset.csv">Dataset
+## Questions (KPIs)
+Objective 1: Overall Sales Performance
+1.	What are the total sales and total profit?
+2.	Which product categories contribute the largest share of total sales?
+3.	How do sales change over time?
+4.	Which regions generate the highest sales?
+Objective 2: Product Performance
+1.	Which categories and sub-categories generate the highest sales?
+2.	Which products have high sales but comparatively low profit?
+Objective 3: Profit and Discount Analysis
+1.	Which categories and regions generate the highest profit?
+2.	Is there a relationship between discount and profit?
+Objective 4: Geographic Performance
+1.	Which states and cities generate the highest sales?
+2.	Which locations have high sales but comparatively low profit?
