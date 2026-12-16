@@ -13,12 +13,15 @@ Objective 1: Overall Sales Performance
 2.	Which product categories contribute the largest share of total sales?
 3.	How do sales change over time?
 4.	Which regions generate the highest sales?
+   
 Objective 2: Product Performance
 1.	Which categories and sub-categories generate the highest sales?
 2.	Which products have high sales but comparatively low profit?
+   
 Objective 3: Profit and Discount Analysis
 1.	Which categories and regions generate the highest profit?
 2.	Is there a relationship between discount and profit?
+   
 Objective 4: Geographic Performance
 1.	Which states and cities generate the highest sales?
 2.	Which locations have high sales but comparatively low profit?
