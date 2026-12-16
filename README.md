@@ -6,7 +6,7 @@
 •Identify high-performing states, cities, and regions.
 •Support better business decisions through data analysis.
 ## Dataset Used
-- <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/Supermart%20Grocery%20Sales%20-%20Retail%20Analytics%20Dataset.csv">Dataset
+- <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/Supermart%20Grocery%20Sales%20-%20Retail%20Analytics%20Dataset.csv">Dataset</a>
 ## Questions (KPIs)
 Objective 1: Overall Sales Performance
 1.	What are the total sales and total profit?
@@ -26,4 +26,4 @@ Objective 4: Geographic Performance
 1.	Which states and cities generate the highest sales?
 2.	Which locations have high sales but comparatively low profit?
    ## Dashboard interaction 
-   - <a href="
+   - <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/supermart%20dashboard%20screenshot.png">View Dashboard</a>
