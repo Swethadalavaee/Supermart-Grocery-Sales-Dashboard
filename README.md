@@ -25,3 +25,5 @@ Objective 3: Profit and Discount Analysis
 Objective 4: Geographic Performance
 1.	Which states and cities generate the highest sales?
 2.	Which locations have high sales but comparatively low profit?
+   ## Dashboard interaction 
+   - <a href="
