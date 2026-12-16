@@ -25,8 +25,7 @@ Objective 3: Profit and Discount Analysis
 Objective 4: Geographic Performance
 1.	Which states and cities generate the highest sales?
 2.	Which locations have high sales but comparatively low profit?
-   ## Dashboard interaction 
-   - <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/supermart%20dashboard%20screenshot.png">View Dashboard</a>
+   -  Dashboard interaction  - <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/supermart%20dashboard%20screenshot.png">View Dashboard</a>
 ## Project Process
 1.	Imported the Supermart Grocery Sales dataset into Microsoft Excel.
 2.	Checked and organized the data.
@@ -35,4 +34,8 @@ Objective 4: Geographic Performance
 5.	Analyzed product, category, discount, and regional performance.
 6.	Created charts and visualizations.
 7.	Designed an interactive dashboard to present key insights
+   ## Dashboard
+   
+
+
 
