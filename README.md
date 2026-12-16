@@ -35,7 +35,7 @@ Objective 4: Geographic Performance
 6.	Created charts and visualizations.
 7.	Designed an interactive dashboard to present key insights
    ## Dashboard
-  <a href=" https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/supermart%20dashboard%20screenshot.png">
+  <a href="https://github.com/Swethadalavaee/Supermart-Grocery-Sales-Dashboard/blob/main/supermart%20dashboard%20screenshot.png">Dashboard</a>
 
 
 
