@@ -1,2 +1,7 @@
-# Supermart-Grocery-Sales-Dashboard
-This project focuses on analyzing Supermart grocery sales data using Microsoft Excel. It provides insights into sales, profit, product performance, discounts, and geographical performance through an interactive dashboard.
+#Supermart Grocery Sales Dashboard
+##Project Objective
+•	Understand overall sales and profit performance.
+•	Identify top-performing product categories and products.
+•	Analyze the relationship between discounts and profit.
+•	Identify high-performing states, cities, and regions.
+•	Support better business decisions through data analysis.
